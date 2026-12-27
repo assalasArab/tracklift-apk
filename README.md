@@ -4,7 +4,7 @@ TrackLift, l'appli de muscu, en appli Android.
 
 ## ⬇️ [Télécharger TrackLift.apk](https://github.com/assalasArab/tracklift-apk/raw/main/TrackLift.apk)
 
-Version **2026.12.26g** · 75 Mo · Android 7 ou plus récent
+Version **2026.12.27a** · 63 Mo · Android 7 ou plus récent
 
 ## Installer
 
@@ -17,10 +17,11 @@ Tu avais déjà TrackLift ? Installe simplement la nouvelle version par-dessus :
 
 ## Nouveautés de cette version
 
-- Après chaque série, note à quelle rep c'est devenu dur : touche le numéro de la rep, ou ✓ si c'était facile jusqu'au bout.
-- Appui par erreur sur « Série validée » ? Le bouton **Annuler** remet la série en cours.
-- Page Progrès rangée en trois onglets : Poids, Entraînement, Exercices.
-- Coffre des cadeaux : trois caisses à thème, ouverture de 3, 5 ou 10 coffres d'un coup.
-- Pas, calories et sommeil lus dans Santé Connect.
+- La dureté de la série se note pendant que tu la remplis : une bande de cases sous les reps et le poids, touche la rep où c'est devenu dur (ou ✓ si c'était facile jusqu'au bout).
+- Plusieurs séries secondaires à la suite pour un dégressif, chacune avec sa dureté.
+- **Revenir** remplace Annuler : la série d'avant redevient la série en cours pour la corriger, la refaire ou la passer, autant de fois que tu veux.
+- Vue d'ensemble de la séance : glisse une carte vers la gauche pour retirer un exercice, tiens ⋮⋮ pour changer l'ordre, « + » pour en ajouter un.
+- Les propositions de charge tiennent compte de l'ordre des exercices.
+- Ton héros s'affiche plus vite, et l'appli est plus légère (63 Mo au lieu de 75).
 
 Tu préfères ne rien installer ? TrackLift marche aussi dans le navigateur : https://assalasarab.github.io/tracklift.github.io/
