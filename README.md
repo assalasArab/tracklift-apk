@@ -4,7 +4,7 @@ TrackLift, l'appli de muscu, en appli Android.
 
 ## ⬇️ [Télécharger TrackLift.apk](https://github.com/assalasArab/tracklift-apk/raw/main/TrackLift.apk)
 
-Version **2026.12.27a** · 63 Mo · Android 7 ou plus récent
+Version **2026.12.28a** · 63 Mo · Android 7 ou plus récent
 
 ## Installer
 
@@ -17,11 +17,11 @@ Tu avais déjà TrackLift ? Installe simplement la nouvelle version par-dessus :
 
 ## Nouveautés de cette version
 
-- La dureté de la série se note pendant que tu la remplis : une bande de cases sous les reps et le poids, touche la rep où c'est devenu dur (ou ✓ si c'était facile jusqu'au bout).
-- Plusieurs séries secondaires à la suite pour un dégressif, chacune avec sa dureté.
-- **Revenir** remplace Annuler : la série d'avant redevient la série en cours pour la corriger, la refaire ou la passer, autant de fois que tu veux.
-- Vue d'ensemble de la séance : glisse une carte vers la gauche pour retirer un exercice, tiens ⋮⋮ pour changer l'ordre, « + » pour en ajouter un.
-- Les propositions de charge tiennent compte de l'ordre des exercices.
-- Ton héros s'affiche plus vite, et l'appli est plus légère (63 Mo au lieu de 75).
+- **Écran verrouillé :** pendant la séance, une carte TrackLift montre l'exercice, la série et le repos en grand avec une barre qui avance, et les boutons « Série validée », « +30 s » et « Passer », sans déverrouiller. Sur Android 16, le compteur du repos apparaît aussi dans la barre d'état.
+- **Fin du repos :** le téléphone vibre et sonne, même verrouillé ou dans la poche.
+- **Widget :** appui long sur l'écran d'accueil › Widgets › TrackLift. Il montre ta flamme, ta pesée du jour, ta prochaine séance et tes séances de la semaine ; pendant la séance, l'exercice, le repos et les boutons.
+- **Rappels :** 30 min avant une séance de ton planning, le soir quand ta flamme va s'éteindre, et quand ton bilan de la semaine est prêt. Réglages dans le menu › Notifications.
+- **Samsung Health, montre et balance** (par Santé Connect) : ta pesée remplit ton poids du jour, tes kcal dépensées s'affichent, tes courses et sorties vélo apparaissent sous tes séances, ton cœur moyen pendant la séance est noté, et tes séances partent dans Samsung Health. À autoriser dans « Santé et applis ».
+- **Ajouter en pote d'un geste :** touche quelqu'un dans un programme en commun, une séance de groupe, le planning ou un défi.
 
 Tu préfères ne rien installer ? TrackLift marche aussi dans le navigateur : https://assalasarab.github.io/tracklift.github.io/
