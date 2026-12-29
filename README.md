@@ -4,7 +4,7 @@ TrackLift, l'appli de muscu, en appli Android.
 
 ## ⬇️ [Télécharger TrackLift.apk](https://github.com/assalasArab/tracklift-apk/raw/main/TrackLift.apk)
 
-Version **2026.12.28a** · 63 Mo · Android 7 ou plus récent
+Version **2026.12.29a** · 63 Mo · Android 7 ou plus récent
 
 ## Installer
 
@@ -16,6 +16,10 @@ Version **2026.12.28a** · 63 Mo · Android 7 ou plus récent
 Tu avais déjà TrackLift ? Installe simplement la nouvelle version par-dessus : tes séances restent sur ton compte.
 
 ## Nouveautés de cette version
+
+- **Arène :** nouveau bouton « Arène » dans la barre du bas. Ton héros part directement dans le jeu 3D Arène de Fonte, avec sa tenue, son arme et son aura, sans code à copier.
+
+### Déjà dans la version précédente
 
 - **Écran verrouillé :** pendant la séance, une carte TrackLift montre l'exercice, la série et le repos en grand avec une barre qui avance, et les boutons « Série validée », « +30 s » et « Passer », sans déverrouiller. Sur Android 16, le compteur du repos apparaît aussi dans la barre d'état.
 - **Fin du repos :** le téléphone vibre et sonne, même verrouillé ou dans la poche.
